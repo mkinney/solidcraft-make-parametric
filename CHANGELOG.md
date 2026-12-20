@@ -5,6 +5,11 @@ release notes and refuses a tag without one.
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-20
+
+- The Workshop listing and the README now show the plugin's panel (Scan, rename, Apply).
+  The plugin itself is unchanged.
+
 ## [0.1.0] - 2026-12-19
 
 The first release.
