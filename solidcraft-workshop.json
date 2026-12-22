@@ -3,7 +3,7 @@
   "id": "make-parametric",
   "name": "Make Parametric",
   "kind": "plugin",
-  "version": "0.1.2",
+  "version": "0.2.0",
   "licence": "Apache-2.0",
   "min_app_version": "0.67.0",
   "summary": "Turns the typed-in numbers of a finished design into named parameters: change one value and every hole, wall or radius that uses it follows.",
@@ -12,7 +12,7 @@
   "tags": ["parameters", "parametric", "dimensions", "expressions", "cleanup", "variables", "rename", "refactor", "parameter-table", "sketch"],
   "permissions": [],
   "files": [
-    { "asset": "make-parametric-0.1.2.zip", "role": "package" },
+    { "asset": "make-parametric-0.2.0.zip", "role": "package" },
     { "path": "docs/cover.png", "role": "image" },
     { "path": "docs/images/03-scanned-rows.png", "role": "image" },
     { "path": "docs/images/04-rename-a-row.png", "role": "image" },
